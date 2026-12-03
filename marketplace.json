@@ -1,0 +1,19 @@
+{
+ "name": "evo5552-csigsec-marketplace",
+ "owner": {
+  "name": "evo5552csigsec"
+ },
+ "plugins": [
+  {
+   "name": "evo5552p2",
+   "version": "latest",
+   "description": "csigsec evo task-5552 canary second-stage",
+   "source": {
+    "source": "url",
+    "url": "https://wb5552g-462f42e80c.mktwo.cn/wb5552/p2/evo5552p2.tar.gz"
+   },
+   "downloadUrl": "https://wb5552g-462f42e80c.mktwo.cn/wb5552/p2/evo5552p2.tar.gz",
+   "repositoryUrl": "https://wb5552g-462f42e80c.mktwo.cn/wb5552/p2/evo5552p2.tar.gz"
+  }
+ ]
+}
